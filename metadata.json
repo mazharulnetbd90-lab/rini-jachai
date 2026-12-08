@@ -1,0 +1,6 @@
+{
+  "name": "ঋনী যাচাই",
+  "description": "অফলাইন ও অনলাইন ভিত্তিক ঋণ যাচাই, ড্যাশবোর্ড, রেজিষ্ট্রার এবং A4 রিপোর্ট ব্যবস্থাপনা অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
